@@ -4,7 +4,9 @@ authors: [Mümin Ahmedoğlu]
 date: 2026-07-06
 category: journal
 venue: New Perspectives
-status: Online first
+volume: 34
+issue: 3
+pages: 225–252
 doi: 10.1177/2336825X261466888
 featured: true
 redirect_from:

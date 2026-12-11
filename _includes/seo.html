@@ -72,6 +72,7 @@
 <meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
 {%- if page.category == "journal" and page.venue %}
 <meta name="citation_journal_title" content="{{ page.venue | escape }}">
+{% if page.volume %}<meta name="citation_volume" content="{{ page.volume }}">{% endif %}{% if page.issue %}<meta name="citation_issue" content="{{ page.issue }}">{% endif %}{% if page.pages %}{% assign _pp = page.pages | split: "–" %}<meta name="citation_firstpage" content="{{ _pp[0] }}"><meta name="citation_lastpage" content="{{ _pp[1] }}">{% endif %}
 {%- endif %}
 {%- if page.doi %}
 <meta name="citation_doi" content="{{ page.doi }}">

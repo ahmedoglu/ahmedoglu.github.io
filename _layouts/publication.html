@@ -7,7 +7,7 @@ layout: default
     <p class="pub-kicker"><span class="badge badge-{{ page.category }}">{% include pub-label.html category=page.category %}</span><span class="pub-year">{{ page.date | date: "%Y" }}</span>{% if page.status %}<span class="pub-status">{{ page.status | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% endif %}</p>
     <h1 class="pub-page-title">{{ page.title }}</h1>
     <p class="pub-authors pub-authors-lg">{% include authors.html authors=page.authors %}</p>
-    {%- if page.venue %}<p class="pub-venue-lg">{{ page.venue }}</p>{% endif %}
+    {%- if page.venue %}<p class="pub-venue-lg">{% include venue.html p=page %}</p>{% endif %}
     <div class="pub-actions">
       {%- if page.doi %}<a class="btn btn-primary" href="https://doi.org/{{ page.doi }}">Read the article{% include icon.html name="external" %}</a>{% endif %}
       {%- if page.pdf %}<a class="btn" href="{% include url.html u=page.pdf %}">{% include icon.html name="download" %}PDF</a>{% endif %}

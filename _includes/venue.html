@@ -1,0 +1,5 @@
+{%- comment -%} Venue with volume(issue), pages when given. Usage: {% include venue.html p=p %} {%- endcomment -%}
+{%- assign _p = include.p -%}
+{{- _p.venue -}}
+{%- if _p.volume %} {{ _p.volume }}{% if _p.issue %}({{ _p.issue }}){% endif %}{% endif -%}
+{%- if _p.pages %}, {{ _p.pages }}{% endif -%}

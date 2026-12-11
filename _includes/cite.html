@@ -46,13 +46,16 @@
 
 {%- case p.category -%}
 {%- when "journal" -%}
-  {%- capture apa -%}{{ apa_str }} ({{ year }}). {{ p.title }}. *{{ p.venue }}*.{% if p.doi %} https://doi.org/{{ p.doi }}{% endif %}{%- endcapture -%}
+  {%- capture apa -%}{{ apa_str }} ({{ year }}). {{ p.title }}. *{{ p.venue }}*{% if p.volume %}, *{{ p.volume }}*{% if p.issue %}({{ p.issue }}){% endif %}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}.{% if p.doi %} https://doi.org/{{ p.doi }}{% endif %}{%- endcapture -%}
   {%- capture bibtex -%}
 @article{{ '{' }}{{ key }},
   author  = {{ '{' }}{{ bib_authors | join: " and " }}},
   title   = {{ '{' }}{{ bib_title }}},
   journal = {{ '{' }}{{ p.venue }}},
-  year    = {{ '{' }}{{ year }}},{% if p.doi %}
+  year    = {{ '{' }}{{ year }}},{% if p.volume %}
+  volume  = {{ '{' }}{{ p.volume }}},{% endif %}{% if p.issue %}
+  number  = {{ '{' }}{{ p.issue }}},{% endif %}{% if p.pages %}
+  pages   = {{ '{' }}{{ p.pages | replace: "–", "--" }}},{% endif %}{% if p.doi %}
   doi     = {{ '{' }}{{ p.doi }}},{% endif %}
 }
   {%- endcapture -%}

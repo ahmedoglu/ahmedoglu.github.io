@@ -26,20 +26,20 @@ interests:
 bio_third_person: >-
   Mümin Ahmedoğlu is a doctoral researcher in the Department of Business
   Decisions and Analytics at the University of Vienna. He works in defense
-  economics and market design in European defense. His dissertation studies how national
-  buyers and governments decide at the margins drawn by the EU’s procurement rules, NATO’s
-  spending guideline, and the pooling programs of the Union and the Alliance, and what those
-  decisions mean for competition, burden sharing, and joint capability. Before academia, he worked on unmanned aerial
+  economics and market design in European defense. His dissertation studies how business is done in Europe’s defense market after 2022:
+  whether the supply of the armed forces is won in competition or negotiated with incumbent
+  suppliers, whether the surge locks buyers into the suppliers it chose, and whether states
+  meet spending rules by buying more defense or by reporting more. Before academia, he worked on unmanned aerial
   vehicle programs at Baykar and STM in Türkiye. He holds an M.Sc. in
   Management and Technology from the Technical University of Munich and a
   B.Sc. in Industrial Engineering from Middle East Technical University.
 ---
 
-I study how Europe buys, counts, and pools its defense. As a doctoral researcher at the University of Vienna, I work on defense economics and market design in European defense: how buyers and governments decide at the margins that common rules draw, who wins defense contracts, how allies meet NATO’s spending line, and what Europe’s largest defense build-up since the Cold War means for competition, burden sharing, and joint capability.
+I study how business is done in Europe’s defense market. As a doctoral researcher at the University of Vienna, I work on defense economics and market design in European defense: whether the supply of the armed forces is won in competition or negotiated with the suppliers in place, whether Europe’s largest defense build-up since the Cold War locks buyers into the suppliers it chose, and whether states meet spending rules by buying more defense or by reporting more.
 
 ### Research
 
-My dissertation, *Buying, Counting and Pooling*, studies the national decisions that Europe’s common rules leave free. In the procurement registers of Spain, Italy, and Portugal, the estimated values of defense contracts bunch just below the EU thresholds above which the Union’s procedures apply. After Russia’s full-scale invasion of Ukraine, defense buyers across Europe turned not to more competition but to negotiated sole-source awards for incumbent prime contractors. *Paying to the Line* reads NATO’s own figures release by release to ask how allies reach the two-percent line: by spending more, by counting more, or by announcing figures that are later revised away. With Bohuslav Pernica, I study how 496 pooling programs of the EU and NATO integrate European defense layer by layer. Alongside the dissertation, I use text analysis of more than six million sentences to trace how EU institutions translate the same crises into different languages of threat, sovereignty, and capability, and I study Czechia’s defense-industrial strategy.
+My dissertation, *Negotiated Business and Reported Numbers*, studies what the rearmament after 2022 and Europe’s common rules did to the business of supplying its armed forces. Using tender records from across Europe, I find that after Russia’s full-scale invasion of Ukraine, defense buyers turned not to more competition but to negotiated sole-source awards for incumbent prime contractors. *Locked In* asks whether the platforms bought in the surge tie buyers to their suppliers for a platform cycle. *Paying to the Line* reads NATO’s own figures release by release, beside the EU’s new escape clause for defense, to ask whether allies reach their targets by spending more, by counting more, or by announcing figures that are later revised away. Alongside the dissertation, I study bunching below the EU’s procurement thresholds and, with Bohuslav Pernica and Anessa L. Kimball, how 496 pooling programs of the EU and NATO integrate European defense. I also use text analysis of more than six million sentences to trace how EU institutions translate the same crises into different languages of threat, sovereignty, and capability, and I study Czechia’s defense-industrial strategy.
 
 ### Background
 
@@ -47,4 +47,4 @@ I came to research from inside the defense industry. Trained as an industrial en
 
 ### Talks, writing, and teaching
 
-My research has appeared in *New Perspectives*, and I have presented it at the International Conference on Economics and Security, the Swedish Defence University, and Masaryk University. I write *Defense Economics Notes*, a newsletter on defense economics and industrial capacity, and I teach Human Resource Management at the University of Vienna. I work in English, Turkish, and Arabic, and I am learning German.
+My research has appeared in *New Perspectives* and is forthcoming in *European Security*, and I have presented it at the International Conference on Economics and Security, the Swedish Defence University, and Masaryk University. I write *Defense Economics Notes*, a newsletter on defense economics and industrial capacity, and I teach Human Resource Management at the University of Vienna. I work in English, Turkish, and Arabic, and I am learning German.

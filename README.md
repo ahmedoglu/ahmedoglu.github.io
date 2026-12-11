@@ -95,6 +95,9 @@ The abstract goes here.
 To make a co-author’s name a link, add `Name: URL` to `_data/coauthors.yml`,
 spelling the name exactly as in `authors`.
 
+For a journal article, `volume`, `issue` and `pages` are optional; when given,
+they appear after the journal name and in the citations.
+
 A citation (APA) and a BibTeX entry are generated automatically from these
 fields. When a working paper is published, change `category` to `journal` and
 add `venue` and `doi`.

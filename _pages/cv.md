@@ -21,9 +21,9 @@ description: >-
 ### Ph.D. in Business Decisions and Analytics
 University of Vienna · Vienna, Austria · Oct 2025–present
 
-Dissertation: *Buying, Counting and Pooling: National Decisions under Common Rules in Europe’s Rearmament*, four essays on the EU’s procurement thresholds and procedures, NATO’s two-percent guideline, and pooling in the Union and the Alliance
+Dissertation: *Negotiated Business and Reported Numbers: Defense Procurement, Supplier Lock-In and Spending Rules in Europe’s Rearmament*, three chapters on negotiated awards after the 2022 shock, supplier lock-in, and real and reported defense spending under NATO’s target and the EU’s escape clause
 
-Supervisors: Prof. Dr. Oliver Fabel and Ass.-Prof. Dr. Dmitriy Knyazev
+Supervisors: Prof. Dr. Oliver Fabel and Assoz. Prof. Dr. Dmitriy Knyazev
 
 <details markdown="1">
 <summary>Doctoral coursework</summary>
@@ -83,7 +83,7 @@ Introduction to Probability · Introduction to Statistics · Statistical Linear 
 ### Doctoral Researcher, Economics of Defense Procurement
 University of Vienna, Department of Business Decisions and Analytics · Vienna, Austria · Oct 2025–present
 
-I research how Europe’s common rules shape national decisions in its rearmament: how defense buyers respond to the EU’s procurement thresholds and to the demand shock of 2022, how NATO’s spending targets shape what allies spend and report, and how the pooling programs of the EU and NATO integrate European defense. I also teach Human Resource Management in the Bachelor program in Business Administration.
+I research how business is done in Europe’s defense market after 2022: whether defense buyers compete or negotiate, whether the surge locks them into the suppliers it chose, and whether states meet spending rules by buying more defense or by reporting more. I also teach Human Resource Management in the Bachelor program in Business Administration.
 
 ### Graduate Research Assistant, SYNCPOL (ERC Advanced Grant)
 Ludwig-Maximilians-Universität München (LMU) · Munich, Germany · Apr 2025–Oct 2025
@@ -100,7 +100,8 @@ I worked on the ERC-funded project SYNCPOL: Synchronized Politics, where I model
 
 ## Work in progress
 
-- *Paying to the Line: Real and Reported Compliance with NATO’s Two-Percent Guideline*. Third dissertation paper, in preparation.
+- *Locked In: The Fundamental Transformation in Europe’s Rearmament*. Second dissertation chapter, design stage.
+- *Paying to the Line: Real and Reported Defense Spending under NATO’s Target and the EU’s Escape Clause*. Third dissertation chapter, in preparation.
 
 ## Presentations
 

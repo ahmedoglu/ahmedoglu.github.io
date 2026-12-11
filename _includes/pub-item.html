@@ -3,7 +3,7 @@
 <article class="pub" id="{{ pid }}">
   <p class="pub-kicker"><span class="badge badge-{{ p.category }}">{% include pub-label.html category=p.category %}</span><span class="pub-year">{{ p.date | date: "%Y" }}</span>{% if p.status %}<span class="pub-status">{{ p.status | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% endif %}</p>
   <h3 class="pub-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-  <p class="pub-authors">{% include authors.html authors=p.authors %}{% if p.venue %}<span class="pub-venue">{{ p.venue }}</span>{% endif %}</p>
+  <p class="pub-authors">{% include authors.html authors=p.authors %}{% if p.venue %}<span class="pub-venue">{% include venue.html p=p %}</span>{% endif %}</p>
   <div class="pub-actions">
     <button type="button" class="pill js-only" data-toggle="{{ pid }}-abs" aria-expanded="false" aria-controls="{{ pid }}-abs">Abstract</button>
     {%- if p.doi %}<a class="pill" href="https://doi.org/{{ p.doi }}">DOI{% include icon.html name="external" %}</a>{% endif %}
