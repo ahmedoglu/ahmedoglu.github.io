@@ -7,7 +7,7 @@ redirect_from:
   - /resume.html
 description: >-
   Curriculum vitae of Mümin Ahmedoğlu, doctoral researcher at the University
-  of Vienna: education, research experience, publications, and talks.
+  of Vienna: education, research experience, publications, conferences, and workshops.
 ---
 
 {% comment %}
@@ -103,7 +103,7 @@ I worked on the ERC-funded project SYNCPOL: Synchronized Politics, where I model
 - *Locked In: The Fundamental Transformation in Europe’s Rearmament*. Second dissertation chapter, design stage.
 - *Paying to the Line: Real and Reported Defense Spending under NATO’s Target and the EU’s Escape Clause*. Third dissertation chapter, in preparation.
 
-## Presentations
+## Conferences and workshops
 
 {% include cv-talks.html %}
 

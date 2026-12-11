@@ -16,7 +16,7 @@ and commit.
 | News on the home page             | `_data/news.yml`                          |
 | Name, title, email, profile links | `_config.yml` (the `author` and `profiles` sections) |
 | Publications and working papers   | `_publications/` (one file per paper)     |
-| Talks                             | `_talks/` (one file per talk)             |
+| Conferences & workshops           | `_talks/` (one file per event)            |
 | Essays                            | `_posts/` (one file per essay)            |
 | Substack posts listed on the site | `_data/substack.yml`                      |
 | Research page text and projects   | `_pages/research.md`                      |
@@ -102,7 +102,11 @@ A citation (APA) and a BibTeX entry are generated automatically from these
 fields. When a working paper is published, change `category` to `journal` and
 add `venue` and `doi`.
 
-## Add a talk
+## Add a talk, workshop, or working group
+
+These appear on the "Conferences & Workshops" page (address `/talks/`) and in
+the CV. `type` is free text, e.g. `Conference presentation`, `Workshop
+presentation`, or `Invited working group`.
 
 Create a file in `_talks/`, for example `_talks/ices-2027.md`:
 
