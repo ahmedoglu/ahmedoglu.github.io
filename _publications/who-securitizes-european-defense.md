@@ -5,9 +5,7 @@ date: 2026-12-11
 category: journal
 venue: European Security
 status: Forthcoming
-# The DOI is assigned but not yet active at doi.org. Remove the "#" below once
-# https://doi.org/10.1080/09662839.2026.2779111 opens the article.
-# doi: 10.1080/09662839.2026.2779111
+doi: 10.1080/09662839.2026.2779111
 featured: true
 keywords: [Securitization, Politicization, CSDP, Strategic autonomy, European Commission, European Parliament, Computational text analysis]
 ---
