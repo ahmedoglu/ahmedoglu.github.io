@@ -1,5 +1,5 @@
 ---
-title: "Just Below the Line: How European Defence Buyers Avoid the EU’s Procurement Rules"
+title: "Just Below the Line: What Defense Buyers Pay to Negotiate"
 authors: [Mümin Ahmedoğlu]
 date: 2026-10-15
 category: working

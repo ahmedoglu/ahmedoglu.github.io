@@ -3,7 +3,7 @@ title: "European Security Structural Integration through Pooling and Sharing: Co
 authors: [Mümin Ahmedoğlu, Bohuslav Pernica, Anessa L. Kimball]
 date: 2026-09-23
 category: working
-status: Under review
+status: Under review at *Journal of European Integration*
 keywords: [Defence cooperation, Galtung, Network analysis, NATO, PESCO, Post-communist states, Collective action]
 ---
 
