@@ -1,0 +1,12 @@
+---
+title: "The Catchers in the BAP: the Allied Baltic Air Policing Operation (2015-2026) and Risk Mitigation through Collective Capacity of AEW&C"
+authors: [Bohuslav Pernica, Anessa L. Kimball, Mümin Ahmedoğlu]
+date: 2026-09-22
+category: working
+status: Submitted to *Journal on Baltic Security*
+keywords: [Alliance, Burden sharing, Realism, Risk, Russia]
+---
+
+This study continues research published by Kimball & Pernica (2026) and Kimball (2021) focusing on risk in strategic decision-making. In this study contributing to economic theory of alliances, we conceptualise NATO Baltic Air Policing (BAP) as a multinational air operation (Hura et al. 2000) combining individual and collective capabilities. The individual capabilities are national Forward Operating Base (FOB) deployed by the NATO nations contributing to BAP with interceptors and military personnel and air force infrastructure provided by Estonia, Latvia, Lithuania, Poland as Host National Support. The collective capability is NATO Airborne Early Warning and Control (AEW&C) Force mitigating risk of loss of aircraft through NATO technological superiority as allied deterrence (Stratvert & Chacko 1983). Employing standardised data for AEW&C capacity and aircraft deployed to BAP in 2015-2026 and their Operation and Maintenance cost per a flight hour (DOD 2027, SAAB 2023) in 2022, we set national contribution to the BAP at the level of individual contributions (standardised costs of flight hour) contributing to the Baltic nations with no intercepting capacity and the level of collective reduction of risk of aircraft’s loss for the countries operating from their FOB. Applying realistic military strategy of coalition of opting (Edström & Gyllensporre 2024) on the BAP, we argue that countries without no capacity of intercepting should compulsory contribute to NAPMO/NAPMA as Luxembourg does to mitigate risk of aircraft’s loss for the nations operating under AEW&C at the NATO Eastern Flank. We paid a special attention to Canada as the state that established NAPMO/NAPMA but it left the AEW&C force in 2010 to not contribute to AEW&C’s final modernisation program. Therefore, Canada seems to be the only very wealthy country that free rides on poor post-communist allies (Poland, Hungary, Czechia, Romania) which currently contribute to NAPMO/NAPMA mitigating the risk of CF-18s’ loss in NATO air defence at the Eastern Flank.
+
+JEL classification: H4, N4, C5
